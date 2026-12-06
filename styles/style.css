@@ -76,25 +76,25 @@
   object-position: right center;
 }
 
-.card__image_2 {
+.card__image_grayscale {
   filter: grayscale(0.7);
 }
-.card__image_3 {
+.card__image_vivid {
   filter: saturate(2.5) hue-rotate(25deg);
 }
-.card__image_4 {
+.card__image_sepia {
   filter: sepia(0.5);
 }
-.card__image_5 {
+.card__image_hue {
   filter: hue-rotate(110deg);
 }
-.card__image_6 {
+.card__image_contrast {
   filter: contrast(1.3);
 }
-.card__image_7 {
+.card__image_blur {
   filter: blur(2px);
 }
-.card__image_8 {
+.card__image_dimmed {
   filter: brightness(0.8) sepia(0.4);
 }
 
@@ -208,10 +208,11 @@
   fill: currentColor;
 }
 
-.dialog {
+.dialog[open] {
   inline-size: min(353px, calc(100% - 34px));
+  max-inline-size: calc(100% - 34px);
   border: 2px solid var(--color-main);
-  padding: 30px;
+  padding: 28px;
   color: var(--color-main);
   background: var(--color-background);
 }
@@ -262,7 +263,7 @@
     block-size: 28px;
   }
 
-  .dialog {
-    padding-inline: 40px;
+  .dialog[open] {
+    padding-inline: 38px;
   }
 }
